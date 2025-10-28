@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 24.8.1.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { line-height: 115%; margin-bottom: 0.1in; background: transparent }
+		pre { background: transparent }
+		pre.western { font-family: "Liberation Mono", monospace; font-size: 10pt }
+		pre.cjk { font-family: "NSimSun", monospace; font-size: 10pt }
+		pre.ctl { font-family: "Liberation Mono", monospace; font-size: 10pt }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre class="western">&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;es&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Restaurante SUMAK - Hermoso, Agradable y Delicioso&lt;/title&gt;
+    &lt;link href=&quot;https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;family=Poppins:wght@300;400;600&amp;display=swap&quot; rel=&quot;stylesheet&quot;&gt;
+    &lt;style&gt;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://lh3.googleusercontent.com/gg/AIJ2gl9Zlb0YZ2P7iuSxiSJPGwFrm6QfrsqYCWbfMn4qT6sowX8BW7l2X8c47FMdEq7rjdI2e2XwoXbwylIwGlubRnNY1yoh992O64fDTTCa3eg3i4tEfLQUrNzGrsfyV0w63D_v4sRSRjEG_QgcFM0623qw-F6P0meeO5InX-6lBlkTDJ441UZDKIWo4Q0xY3k9_x2IwXD44pcSyk4HXwGRwrgU0-vpPUZNoxsYTZwHuohkvgtCRlfkA6--96gDiTWFZEasdtQ7cAw8WR0dv0GOLkHC6L6Q07Di588FzmpOVg0ryZavNvc00EVmRGgTm288uMMODgwEtBN0Zd7YZWgDzJEu=s1024-rj') no-repeat center center fixed;
+            background-size: cover;
+            color: #fff;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 0;
+        }
+        
+        header {
+            text-align: center;
+            padding: 2rem 1rem;
+            background: rgba(58, 40, 20, 0.9);
+            position: relative;
+            border-bottom: 3px solid #D4A574;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            margin-bottom: 0.5rem;
+            color: #FFFFFF;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        
+        .tagline {
+            font-size: 1.1rem;
+            margin: 0 auto;
+            color: #f8f5ee;
+            padding: 0 1rem;
+        }
+        
+        .timer {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-top: 0.5rem;
+            color: #D4A574;
+        }
+        
+        .main-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            padding: 2rem 1rem;
+            max-width: 400px;
+            margin: 0 auto;
+        }
+        
+        .main-btn {
+            color: #fff;
+            border: none;
+            padding: 1.2rem;
+            border-radius: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+            font-size: 1.2rem;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        
+        .main-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+        }
+        
+        .btn-wifi {
+            background: #FF0000;
+        }
+        
+        .btn-menu {
+            background: #FFD700;
+            color: #333;
+        }
+        
+        .btn-menu:hover {
+            background: #FFC400;
+        }
+        
+        .btn-ubicacion {
+            background: #008000;
+        }
+        
+        .section {
+            margin: 1rem;
+            padding: 1.5rem;
+            background: rgba(58, 40, 20, 0.85);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            backdrop-filter: blur(5px);
+            border: 1px solid #D4A574;
+            display: none;
+        }
+        
+        .section.active {
+            display: block;
+        }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            text-align: center;
+            margin-bottom: 1.5rem;
+            color: #D4A574;
+            font-size: 2rem;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 2px;
+            background: #8B4513;
+            margin: 10px auto;
+        }
+        
+        .login-form {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 1.5rem;
+            background: rgba(248, 245, 238, 0.9);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            color: #3a2814;
+        }
+        
+        .form-group {
+            margin-bottom: 1.2rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.4rem;
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        
+        input {
+            width: 100%;
+            padding: 0.8rem;
+            border: 2px solid #D4A574;
+            border-radius: 6px;
+            font-size: 1rem;
+            background: #fff;
+        }
+        
+        .submit-btn {
+            background: #8B4513;
+            color: white;
+            border: none;
+            padding: 1rem 1.5rem;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            width: 100%;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+        
+        .submit-btn:hover {
+            background: #D4A574;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+        
+        .menu-link {
+            display: block;
+            background: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 1.2rem;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.2rem;
+            margin: 1rem auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .menu-link:hover {
+            background: #D4A574;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+        }
+        
+        .rating {
+            text-align: center;
+            background: rgba(248, 245, 238, 0.9);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            color: #3a2814;
+            margin-bottom: 1.5rem;
+        }
+        
+        .stars {
+            font-size: 2.5rem;
+            color: #D4A574;
+            margin-bottom: 1rem;
+            letter-spacing: 3px;
+        }
+        
+        .rating-text {
+            font-size: 1.1rem;
+            color: #8B4513;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+        
+        .location-info {
+            text-align: center;
+            background: rgba(248, 245, 238, 0.9);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            color: #3a2814;
+        }
+        
+        .map-link {
+            display: block;
+            background: #8B4513;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            margin: 1rem auto;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+        }
+        
+        .map-link:hover {
+            background: #D4A574;
+            transform: translateY(-2px);
+        }
+        
+        footer {
+            background: rgba(58, 40, 20, 0.95);
+            color: #f8f5ee;
+            text-align: center;
+            padding: 1.5rem;
+            border-top: 2px solid #D4A574;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 0.5rem;
+        }
+        
+        .social-link {
+            display: inline-block;
+        }
+        
+        .social-logo {
+            width: 30px;
+            height: 30px;
+            vertical-align: middle;
+        }
+        
+        /* Estilos especÃ&shy;ficos para mÃ³viles */
+        @media (max-width: 480px) {
+            .logo {
+                font-size: 3rem;
+            }
+            
+            .tagline {
+                font-size: 0.9rem;
+            }
+            
+            .main-btn {
+                padding: 1rem;
+                font-size: 1.1rem;
+            }
+            
+            header {
+                padding: 1.5rem 0.5rem;
+            }
+            
+            .section {
+                margin: 0.8rem;
+                padding: 1.2rem;
+            }
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;header&gt;
+            &lt;h1 class=&quot;logo&quot;&gt;SUMAK&lt;/h1&gt;
+            &lt;p class=&quot;tagline&quot;&gt;Hermoso Â· Agradable Â· Delicioso&lt;br&gt;AutÃ©ntica GastronomÃ&shy;a Boliviana&lt;/p&gt;
+            &lt;div class=&quot;timer&quot; id=&quot;timer&quot;&gt;00:00:00&lt;/div&gt;
+        &lt;/header&gt;
+        
+        &lt;div class=&quot;main-buttons&quot;&gt;
+            &lt;button class=&quot;main-btn btn-wifi&quot; onclick=&quot;showSection('wifi')&quot;&gt;WiFi&lt;/button&gt;
+            &lt;button class=&quot;main-btn btn-menu&quot; onclick=&quot;showSection('menu')&quot;&gt;MenÃº&lt;/button&gt;
+            &lt;button class=&quot;main-btn btn-ubicacion&quot; onclick=&quot;showSection('ubicacion')&quot;&gt;DirecciÃ³n y CalificaciÃ³n&lt;/button&gt;
+        &lt;/div&gt;
+        
+        &lt;main&gt;
+            &lt;section id=&quot;wifi&quot; class=&quot;section&quot;&gt;
+                &lt;h2 class=&quot;section-title&quot;&gt;ConexiÃ³n WiFi&lt;/h2&gt;
+                &lt;div class=&quot;login-form&quot;&gt;
+                    &lt;div class=&quot;form-group&quot;&gt;
+                        &lt;label for=&quot;usuario&quot;&gt;Usuario:&lt;/label&gt;
+                        &lt;input type=&quot;text&quot; id=&quot;usuario&quot; value=&quot;sumak&quot; readonly&gt;
+                    &lt;/div&gt;
+                    &lt;div class=&quot;form-group&quot;&gt;
+                        &lt;label for=&quot;contrasena&quot;&gt;ContraseÃ±a:&lt;/label&gt;
+                        &lt;input type=&quot;password&quot; id=&quot;contrasena&quot; value=&quot;sumak247&quot; readonly&gt;
+                    &lt;/div&gt;
+                    &lt;button class=&quot;submit-btn&quot; onclick=&quot;alert('Â¡ConexiÃ³n exitosa! Bienvenido a SUMAK - Hermoso, Agradable y Delicioso')&quot;&gt;Conectarse&lt;/button&gt;
+                &lt;/div&gt;
+            &lt;/section&gt;
+            
+            &lt;section id=&quot;menu&quot; class=&quot;section&quot;&gt;
+                &lt;h2 class=&quot;section-title&quot;&gt;Nuestro MenÃº&lt;/h2&gt;
+                &lt;p style=&quot;text-align: center; margin-bottom: 1.5rem; font-size: 1.1rem;&quot;&gt;
+                    Descubre nuestra deliciosa selecciÃ³n de platos tÃ&shy;picos bolivianos
+                &lt;/p&gt;
+                &lt;a href=&quot;https://wa.me/c/5492617526242&quot; target=&quot;_blank&quot; class=&quot;menu-link&quot;&gt;
+                    Ver MenÃº Completo en WhatsApp
+                &lt;/a&gt;
+                &lt;p style=&quot;text-align: center; margin-top: 1rem; font-style: italic;&quot;&gt;
+                    Haz clic arriba para ver nuestro menÃº completo y hacer tu pedido
+                &lt;/p&gt;
+            &lt;/section&gt;
+            
+            &lt;section id=&quot;ubicacion&quot; class=&quot;section&quot;&gt;
+                &lt;h2 class=&quot;section-title&quot;&gt;UbicaciÃ³n y CalificaciÃ³n&lt;/h2&gt;
+                &lt;div class=&quot;rating&quot;&gt;
+                    &lt;div class=&quot;stars&quot;&gt;âââââ&lt;/div&gt;
+                    &lt;div class=&quot;rating-text&quot;&gt;
+                        Por favor califica y comenta tu visita, tu opiniÃ³n ayuda a mejorar la experiencia futura.
+                    &lt;/div&gt;
+                    &lt;a href=&quot;https://maps.app.goo.gl/B6gayag2mY4sRy5i8&quot; target=&quot;_blank&quot; class=&quot;map-link&quot;&gt;Abrir en Google Maps&lt;/a&gt;
+                &lt;/div&gt;
+            &lt;/section&gt;
+        &lt;/main&gt;
+        
+        &lt;footer&gt;
+            &lt;p&gt;Restaurante SUMAK&lt;/p&gt;
+            &lt;p&gt;Hermoso Â· Agradable Â· Delicioso&lt;/p&gt;
+            &lt;p&gt;Â© 2025 AutÃ©ntica GastronomÃ&shy;a Boliviana&lt;/p&gt;
+            &lt;div class=&quot;social-links&quot;&gt;
+                &lt;a href=&quot;https://www.facebook.com/profile.php?id=61576603961881&quot; target=&quot;_blank&quot; class=&quot;social-link&quot;&gt;
+                    &lt;img src=&quot;https://up.yimg.com/ib/th/id/OIP.PJKAufdN29Id6hrI2oyBmgHaHa?pid=Api&amp;rs=1&amp;c=1&amp;qlt=95&amp;w=121&amp;h=121&quot; alt=&quot;Facebook&quot; class=&quot;social-logo&quot;&gt;
+                &lt;/a&gt;
+                &lt;a href=&quot;https://wa.me/5492617526242&quot; target=&quot;_blank&quot; class=&quot;social-link&quot;&gt;
+                    &lt;img src=&quot;https://tse2.mm.bing.net/th/id/OIP.DA9f7aeCkLGQqNPHgweRuwHaHa?pid=Api&amp;P=0&amp;h=180&quot; alt=&quot;WhatsApp&quot; class=&quot;social-logo&quot;&gt;
+                &lt;/a&gt;
+            &lt;/div&gt;
+        &lt;/footer&gt;
+    &lt;/div&gt;
+    
+    &lt;script&gt;
+        // Contador de tiempo
+        let seconds = 0;
+        let minutes = 0;
+        let hours = 0;
+        
+        function updateTimer() {
+            seconds++;
+            if (seconds &gt;= 60) {
+                seconds = 0;
+                minutes++;
+                if (minutes &gt;= 60) {
+                    minutes = 0;
+                    hours++;
+                }
+            }
+            
+            const timerElement = document.getElementById('timer');
+            timerElement.textContent = `${hours.toString().padStart(2, '0')}:${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+        }
+        
+        // Iniciar el contador
+        setInterval(updateTimer, 1000);
+        
+        function showSection(sectionId) {
+            // Ocultar todas las secciones
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(section =&gt; {
+                section.classList.remove('active');
+            });
+            
+            // Mostrar la secciÃ³n seleccionada
+            document.getElementById(sectionId).classList.add('active');
+        }
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
